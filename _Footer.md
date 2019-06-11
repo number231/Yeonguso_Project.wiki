@@ -1,7 +1,6 @@
-Welcome to the Yeonguso_Project wiki!
-
 항해일지
-1주차: 기본적인 
+
+1주차: 기본적인 주제 설
 
 2주차: MVP 완성
 
